@@ -1,0 +1,8 @@
+services:
+  web:
+    image: nginx:1.27
+    privileged: true
+    network_mode: host
+    user: root
+    volumes:
+      - /var/run/docker.sock:/var/run/docker.sock
