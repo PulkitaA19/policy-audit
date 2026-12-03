@@ -1,0 +1,5 @@
+services:
+  api:
+    image: python:3.11-slim
+    privileged: true
+    user: "1000:1000"
